@@ -1,0 +1,7 @@
+{
+    "claude": {
+          "model": "claude-opus-4-6",
+          "fallbacks": ["claude-sonnet-4-6", "claude-sonnet-4-5-20241022"]
+    },
+    "version": 1
+}
